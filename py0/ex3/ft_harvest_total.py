@@ -3,4 +3,3 @@ def ft_harvest_total() -> None:
     day_two = int(input("Day 2 harvest: "))
     day_three = int(input("Day 3 harvest: "))
     print(f"Total harvest: {day_one + day_three + day_two}")
-    
